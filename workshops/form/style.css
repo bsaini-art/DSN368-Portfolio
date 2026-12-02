@@ -1,0 +1,19 @@
+:root {
+  --bg: #101216;
+  --text: #F4F5F7;
+  --accent: #818CF8;
+  --secondary: #20242C;
+  --success: #4ADE80;
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 2rem 1rem; background: var(--bg); color: var(--text); font-family: Inter, system-ui, sans-serif; font-size: 18px; line-height: 1.5; }
+main { max-width: 40rem; margin: 0 auto; }
+h1 { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: clamp(2.25rem, 6vw, 4rem); line-height: 1.1; }
+form { max-width: 32rem; }
+label { display: block; margin-bottom: .25rem; }
+input, textarea, button { font: inherit; }
+input:not([type=hidden]):not([type=checkbox]), textarea { width: 100%; padding: .75rem; border: 2px solid var(--text); background: var(--secondary); color: var(--text); border-radius: 6px; }
+textarea { resize: vertical; }
+input:focus, textarea:focus, button:focus, a:focus { outline: 3px solid var(--accent); outline-offset: 2px; }
+button { background: var(--accent); color: var(--bg); padding: .75rem 1.5rem; border: 0; border-radius: 6px; font-weight: 700; cursor: pointer; }
+a { color: var(--accent); }
