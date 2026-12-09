@@ -1,7 +1,7 @@
 :root {
   --background: #101216;
   --surface: #20242c;
-  --thumbnail: #303644;
+  --success: #4ade80;
   --text: #f4f5f7;
   --accent: #818cf8;
   --heading: 'Space Grotesk', sans-serif;
@@ -34,12 +34,13 @@ a:active { opacity: .8; }
 .navigation li, .site-footer { font-size: .875rem; }
 .brand { font-weight: 700; font-size: 1.25rem; }
 .hero { padding-top: 2rem; margin-bottom: 1.375rem; }
-.hero h1 span { display: block; color: var(--accent); animation: reveal 500ms ease-out both; }
+.hero h1 { animation: reveal 600ms ease-out both; }
+.hero h1 span { display: block; color: var(--accent); }
 .hero p { max-width: 40rem; margin: 1.125rem 0 2.5rem; }
-.button, a.button { display: inline-flex; align-items: center; min-width: 10rem; min-height: 3rem; padding: .625rem .875rem; border: 0; border-radius: .5rem; background: var(--accent); color: var(--background); cursor: pointer; font-size: 1rem; font-weight: 700; text-decoration: none; transition: background-color 160ms ease; }
+.button, a.button { display: inline-flex; align-items: center; min-width: 10rem; min-height: 3rem; padding: .625rem .875rem; border: 0; border-radius: .5rem; background: var(--accent); color: var(--background); cursor: pointer; font-size: 1rem; font-weight: 700; text-decoration: none; transition: background-color 200ms ease; }
 .button:hover { background: var(--text); }
 .button:active { opacity: .8; }
-@keyframes reveal { from { opacity: 0; transform: translateY(.35rem); } to { opacity: 1; transform: translateY(0); } }
+@keyframes reveal { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
 .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(12rem, 16.1875rem); gap: 1.5rem; max-width: 63.4375rem; }
 .about > div { padding-top: 1.75rem; }
 .about p { margin-top: .5rem; max-width: 35rem; }
@@ -56,7 +57,7 @@ a:active { opacity: .8; }
 .project { display: grid; grid-template-rows: auto auto 1fr auto; gap: .6rem; min-height: 18.75rem; padding: .75rem; font-size: 1rem; }
 .project p { align-self: center; }
 .project a { width: fit-content; font: 700 1rem var(--heading); }
-.project-thumbnail { display: block; width: 100%; height: 7.8125rem; border-radius: .5rem; object-fit: cover; background: var(--thumbnail); }
+.project-thumbnail { display: block; width: 100%; height: 7.8125rem; border-radius: .5rem; object-fit: cover; background: var(--surface); }
 .project-title { display: grid; align-content: center; padding: .75rem; color: var(--accent); font: 700 1.125rem var(--heading); }
 .contact { max-width: 40.625rem; margin-top: 4rem; }
 .contact-form { display: grid; gap: .5rem; margin-top: .75rem; font-size: 1rem; }
@@ -97,6 +98,8 @@ a:active { opacity: .8; }
   .site-footer { padding-bottom: 2.5rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .hero h1 span { animation: none; }
+  .hero h1 { animation: none; }
   .button { transition: none; }
 }
+
+body .reading .eyebrow.success { color: var(--success); }

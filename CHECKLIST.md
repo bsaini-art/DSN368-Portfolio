@@ -18,13 +18,13 @@ Build page, Part 1.
 Design page, and build page, Part 2.
 
 - [ ] Looked back at my Week 1 Moodz and Vibes.
-- [ ] My Figma file has three pages: `Styles`, `Specs` and `Design`.
-- [ ] `Specs` has my offer, my call to action, my services, my breakpoint and my motion.
-- [ ] `Styles` has two fonts: one for headings, one for body text.
-- [ ] `Styles` has five colors: background, text, accent, secondary, and one for error or success.
+- [x] My Figma file has three pages: `Styles`, `Specs` and `Design`.
+- [x] `Specs` has my offer, my call to action, my services, my breakpoint and my motion.
+- [x] `Styles` has two fonts: one for headings, one for body text.
+- [x] `Styles` has five colors: background, text, accent, secondary, and one for error or success.
 - [x] `Design` has a `Mobile` frame, 375px wide.
 - [x] `Design` has a `Desktop` frame, 1280px wide.
-- [ ] My site matches my design.
+- [x] My site matches my design.
 - [ ] If I changed the design while I built, my reflection says what changed and why.
 
 ## Part 3 · The page: content
@@ -99,7 +99,7 @@ Build page, Part 6. Due Wednesday, December 9, 1:00 p.m.
 - [ ] My live address opens the new page in a private window.
 - [ ] Clicked every link on the live site.
 - [ ] Narrowed the window to a phone’s width.
-- [ ] Tabbed through the form.
+- [x] Tabbed through the form.
 - [ ] Pasted my live address into the build assignment’s **Website URL** box.
 - [ ] Pasted my repository’s address in the comment.
 - [x] Committed this checklist as `CHECKLIST.md`, with every finished box ticked.

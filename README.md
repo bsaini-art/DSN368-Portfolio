@@ -40,7 +40,7 @@ The Subnautica field guide was reconstructed from the original Figma PDF, includ
 - [Figma desktop and mobile frames](https://www.figma.com/design/qADbcOdsWv1lI0rBh53Bjw/portfolio-landing-saini-f26?node-id=0-1)
 - [Learning log](https://bsaini-art.github.io/DSN368-Portfolio/learning-log.html)
 - Offer: immersive web experiences for independent game developers and creative teams. The primary action is **Get in touch**. Services are web design, web development and game landing pages.
-- Typography: Space Grotesk for headings and Inter for body copy. Palette: background `#101216`, panels `#20242c`, thumbnails `#303644`, text `#f4f5f7` and accent `#818cf8`.
+- Typography: Space Grotesk for headings and Inter for body copy. Palette: background `#101216`, panels `#20242c`, success `#4ade80`, text `#f4f5f7` and accent `#818cf8`.
 - [Recipe demonstration](projects/recipe/) shows an accessible recipe layout. It is an AI-generated substitute for the original course project.
 - [Katherine Johnson tribute](projects/tribute/) uses typography and historical photography to tell her story.
 - [Subnautica Field Guide](projects/field-guide/) organizes an underwater world into a responsive reference.
