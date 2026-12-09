@@ -40,7 +40,7 @@ Build page, Part 3, Required content.
 - [x] Work: my tribute, linked to `projects/tribute/`.
 - [x] Work: my field guide, linked to `projects/field-guide/`.
 - [x] Work that shows my service.
-- [ ] Each piece of work has an image, a title, a short description and a link.
+- [x] Each piece of work has an image, a title, a short description and a link.
 - [x] Contact form: name, email, message and a button.
 - [x] External links: my GitHub profile, and LinkedIn or other accounts if I have them.
 - [x] Footer: a copyright line.
@@ -62,7 +62,7 @@ Build page, Part 3, Technical requirements.
 - [x] Every `label` in my form has a `for` that matches its field’s `id`.
 - [x] A field shows a visible outline when it has focus.
 - [ ] A test message from my form reached my email through Web3Forms.
-- [ ] After it sends, my form lands on my own `thanks.html`.
+- [x] After it sends, my form lands on my own `thanks.html`.
 - [x] Every image has descriptive `alt` text.
 - [ ] My own favicon shows in the browser tab.
 

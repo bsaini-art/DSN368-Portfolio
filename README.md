@@ -29,7 +29,7 @@
 
 ## Before submission
 
-The Subnautica field guide was reconstructed from the original Figma PDF, including eight recovered images. The recipe folder contains the original CodePen submission. The tribute page links to NASA’s exact archival photos because the local files were unavailable; restore the photos as local files when available. Before submitting, replace the introduction card with a personal portrait or self-illustration if necessary; add genuine project screenshots; write the five personal reflection answers; test all links and the contact form on the deployed website.
+The Subnautica field guide was reconstructed from the original Figma PDF, including eight recovered images. The recipe folder contains the original CodePen submission. The tribute page and its NASA photographs were restored from the original CodePen deployment. Before submitting, replace the introduction card with a personal portrait or self-illustration if necessary; add genuine project screenshots; write the five personal reflection answers; test all links and the contact form on the deployed website.
 
 - Field guide source: original student Figma export `field-guide-subnautica-ps-f26 (1).pdf`; original content retained.
 - Tribute photographs: [1966](https://www.nasa.gov/image-article/mathematician-katherine-johnson-work/), [1962](https://www.nasa.gov/image-article/katherine-johnson-work-1962/), [1970](https://www.nasa.gov/image-article/katherine-johnson-with-nasa-langley-colleagues-1970/).
