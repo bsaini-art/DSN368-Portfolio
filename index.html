@@ -1,93 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport"
-content="width=device-width, initial-scale=1">
-    <title>Paul Saini · DESN 368</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-  <header>
-    <h1>Paul Saini</h1>
-    <p>Web Design + Code 1 · Fall 2026 · my course homepage</p>
-    <img src="./images/Untitled.jpg" alt="My DESN 368 homepage banner">
-    <!-- The weeks, as an ordered list, because they happen in order. One item per week, the newest at the bottom. -->
-    </header>
-  <nav>
-    <h2>Contents</h2>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Web design and development for indie game developers and creative teams.">
+  <title>Paul Saini | Creative Web Design</title>
+  <link rel="icon" type="image/svg+xml" href="images/portfolio-icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap site-header">
+    <nav class="navigation" aria-label="Main">
+      <a class="brand" href="./">PS. DESIGN</a>
       <ul>
         <li><a href="#about">About</a></li>
-        <li><a href="#featured">Featured work</a></li>
-        <li><a href="#week-0">Week 0</a></li>
-        <li><a href="#week-1">Week 1</a></li>
-        <li><a href="#toolkit">Toolkit</a></li>
-<li><a href="#resources">Resources</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
-  </nav>
-    <main>
-      <section id="about">
-        <h2>About Me</h2>
-        <p> My name is Paul, I'm learning web design
-    and coding in DESN 368. This website is where I keep
-    track of my assignments, projects, and weekly work.
-    I am learning how to use HTML and CSS to build and
-    design websites.</p>
-      </section>
-      <section id="featured">
-        <h2>Featured work</h2>
-        <article>
-          <h3>Figma Intro Card</h3>
-          <p>I made an intro card in Figma for class. I learned more about organizing a design and working with Figma.</p>
-          <p><a href="https://www.figma.com/design/w01rt84swnfwMMrAZtS60E/desn368f26-intro-cards---FINAL?node-id=29-198&amp;t=2ovV73P9uw5ofq1S-0" target="_blank" rel="noopener noreferrer">See my Figma card</a></p>
-        </article>
-      </section>
-      <section id="weeks">
-        <h2>My work, week by week</h2>
-        <!-- The weeks, as an ordered list... -->
-        <ol>
-          <li id="week-0">Week 0 Setup
-            <ul>
-              <li class="done"><a href="https://github.com/code-and-design-teaching/desn368-f26-workspace-bsaini-art" target="_blank">WORKSHOP: Your workspace</a></li>
-              <li class="done"><a href="https://www.figma.com/design/w01rt84swnfwMMrAZtS60E/desn368f26-intro-cards---FINAL?node-id=29-198&amp;t=2ovV73P9uw5ofq1S-0" target="_blank">APPLY: Figma Card</a></li>
-              <li class="done"><a href="https://github.com/code-and-design-teaching/desn368-f26-workspace-bsaini-art/blob/main/README.md" target="_blank">APPLY: Markdown Tutorial</a></li>
-            </ul>
-          </li>
-          <li id="week-1">Week 1 Setup
-            <!-- next: the rest of Week 1's work -->
-            <ul>
-              <li>Week 1 - How a page reaches you</li>
-            </ul>
-          </li>
-        </ol>
-      </section>
-        <section id="toolkit">
-          <h2>My Toolkit</h2>
-          <ul>
-            <li><a href="https://codepen.io/bsaini-art" target="_blank">My Codepen</a></li>
-            <li><a href="https://www.figma.com/design/w01rt84swnfwMMrAZtS60E/desn368f26-intro-cards---FINAL?node-id=29-198&t=CgsqC4ufLKtjqfNg-0" target="_blank">My Figma File</a></li>
-            <li><a href="https://app.milanote.com/1X9qtO1kROI85O/desn368-f26-home?p=hFmcngREMeg" target="_blank">My Milanote Board</a></li>
-          </ul>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Design for <span>digital worlds.</span></h1>
+      <p>Immersive web experiences for independent game developers and creative teams.</p>
+      <a class="button" href="#contact">Get in touch</a>
+    </section>
+    <section id="about" class="about">
+      <div>
+        <h2>About me</h2>
+        <p>I’m Paul Saini, a design student at Eastern Washington University interested in web development, video games and interactive digital experiences. My work combines visual design and technology to create engaging experiences.</p>
+      </div>
+      <img src="images/figma-card-paul-saini.png" alt="Paul Saini’s personal introduction card" class="about-image">
+    </section>
+    <section id="services" class="services">
+      <h2>Services</h2>
+      <div class="services-grid">
+        <article class="panel"><h3>Web Design</h3><p>Custom layouts with a strong visual identity.</p></article>
+        <article class="panel"><h3>Web Development</h3><p>Responsive websites built using HTML and CSS.</p></article>
+        <article class="panel"><h3>Game Landing Pages</h3><p>Promotional websites showcasing games and gameplay.</p></article>
+      </div>
+    </section>
+    <section id="work" class="work">
+      <h2>Selected work</h2>
+      <div class="work-groups">
+        <section aria-labelledby="course-title">
+          <h3 id="course-title" class="group-title">Course projects</h3>
+          <div class="work-grid">
+            <article class="panel project"><div class="project-thumbnail project-title" aria-hidden="true">Recipe</div><h4>Recipe</h4><p>An accessible digital recipe layout demonstration.</p><a href="projects/recipe/" aria-label="View the recipe project">View project →</a></article>
+            <article class="panel project"><div class="project-thumbnail project-title" aria-hidden="true">A Life in Numbers</div><h4>Tribute</h4><p>Typography, imagery and storytelling in a tribute to Katherine Johnson.</p><a href="projects/tribute/" aria-label="View the tribute project">View project →</a></article>
+            <article class="panel project"><img class="project-thumbnail" src="images/field-guide-preview.jpg" alt="Underwater landscape from the Subnautica field guide"><h4>Subnautica Field Guide</h4><p>An immersive guide to underwater environments.</p><a href="projects/field-guide/" aria-label="View the Subnautica field guide">View project →</a></article>
+          </div>
         </section>
-        <section id="resources">
-  <h2>Course Resources</h2>
-  <ul>
-    <li><a href="https://www.markdowntutorial.com/" target="_blank">Markdown Tutorial</a></li>
-    <li><a href="https://designlab.com/figma-101-course/" target="_blank">Figma 101</a></li>
-    <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Getting_started" target="_blank">Getting Started with CSS</a></li>
-  </ul>
-</section>
-    </main>
-    <aside>
-      <h2>Right now</h2>
-      <p>I'm learning how to use CSS to change the look of my website.</p>
-    </aside>
-    <footer>
-      <p>Last updated <time datetime="2026-10-13">October 13, 2026</time>.</p>
-    </footer>
-  </body>
+        <section aria-labelledby="service-title">
+          <h3 id="service-title" class="group-title">Service work</h3>
+          <article class="panel project"><img class="project-thumbnail" src="images/the-darkness-within.png" alt="The Darkness Within game cover"><h4>The Darkness Within</h4><p>Experimental game development exploring adaptive AI and storytelling.</p><a href="https://derpylumi.itch.io/the-darkness-within" aria-label="View The Darkness Within">View project →</a></article>
+        </section>
+      </div>
+    </section>
+    <section id="contact" class="contact">
+      <h2>Get in touch</h2>
+      <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="a229a023-0b13-4a84-95cb-456787731eb6">
+        <input type="hidden" name="redirect" value="https://bsaini-art.github.io/DSN368-Portfolio/thanks.html">
+        <input type="checkbox" name="botcheck" hidden tabindex="-1" autocomplete="off">
+        <label for="name">Name</label><input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+        <label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+        <button class="button" type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap site-footer">
+    <p>© 2026 Paul Saini</p>
+    <nav aria-label="Footer">
+      <a href="https://github.com/bsaini-art">GitHub</a>
+      <a href="#contact">Contact</a>
+      <a href="reflection.html">Reflection</a>
+      <a href="learning-log.html">Learning log</a>
+    </nav>
+    <p>OpenAI ChatGPT assisted with planning, content drafting and portfolio code.</p>
+  </footer>
+</body>
 </html>
